@@ -25,4 +25,4 @@ Aligned's code has been reviewed by independent security firms. The reports are 
 
 ## Reporting a security issue
 
-If you find a vulnerability or have a security question, write to [security@yetanothercompany.xyz](mailto:security@yetanothercompany.xyz). Please do not open a public issue for security reports.
+If you find a vulnerability or have a security question, write to [security@alignedlayer.com](mailto:security@alignedlayer.com). Please do not open a public issue for security reports.
