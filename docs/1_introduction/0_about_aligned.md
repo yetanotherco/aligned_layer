@@ -22,7 +22,6 @@ Aligned suite of products and services includes:
 
 - ZK Verification Layer (the Proof Aggregation Service)
 - Rollup-as-a-Service (RaaS) Platform
-- Meta-Proving Services
 - Interoperability Protocol
 - Wallet-as-a-Service
 
@@ -32,10 +31,10 @@ Read more: [The Aligned Roadmap](https://roadmap.alignedlayer.com) and [the Alig
 
 By vertically integrating our stack we can provide the best developer experience and highest performance at the lowest possible cost.
 
-- Fully open-source—no proprietary code or licenses
-- Simplicity and minimalism—easy to maintain
-- Modular and flexible—customizable to meet your business needs
-- Future-proofed—designed to support emerging technologies
+- Fully open-source: no proprietary code or licenses
+- Simplicity and minimalism: easy to maintain
+- Modular and flexible: customizable to meet your business needs
+- Future-proofed: designed to support emerging technologies
 
 Whether you’re a seasoned crypto builder or an enterprise launching your first blockchain project, Aligned gives you the tools to deploy powerful Ethereum-native infrastructure without compromising on security, performance, or flexibility.
 
@@ -53,7 +52,7 @@ Aligned’s ZK Verification Layer is the Proof Aggregation Service. The cost red
 
 ## How does Aligned’s stack compare to other solutions?
 
-Aligned's Proof Aggregation Service compresses many proofs into a single recursive proof that is verified directly on Ethereum. Because the final proof is checked by an Ethereum smart contract, it inherits the full cryptographic security of Ethereum — there is no separate trust assumption to reason about, and no new economic security to bootstrap.
+Aligned's Proof Aggregation Service compresses many proofs into a single recursive proof that is verified directly on Ethereum. Because the final proof is checked by an Ethereum smart contract, it inherits the full cryptographic security of Ethereum: there is no separate trust assumption to reason about, and no new economic security to bootstrap.
 
 Other solutions focus on building a separate L1 for proof verification, which sets them apart from Ethereum and requires bootstrapping economic security that can be subject to volatility. Another key feature is that Aligned's approach is stateless, simplifying the process greatly.
 
@@ -73,13 +72,7 @@ The Proof Aggregation Service enables cost-efficient ZK proof verification by co
 
 Because the final proof is verified by an Ethereum smart contract, this achieves Ethereum's full security. It is ideal for services like rollups that require Ethereum's full security but can tolerate higher latency.
 
-To complement these verification capabilities, Aligned’s Meta-proving Services offers an easy interface for accessing centralized and decentralized proving from external providers. Many developers building programs on Aligned with zkVMs will want to delegate proving to different service providers. To address this, we will have a simple SDK that allows developers to code in Rust and easily send their programs for proving to their preferred services.
-
 Aligned’s stack also provides a one-click solution for wallets and rollups. With Aligned’s Wallet-as-a-service infrastructure, developers can easily generate embedded wallets for users, supporting rollups and mobile integrations. It will leverage the latest account abstraction technology, offering seamless wallet services backed by our robust tech stack. And rollups Aligned's RaaS platform simplifies ZK-rollup deployment, allowing clients to launch L2 chains without needing deep blockchain expertise. It streamlines the process for developers and is also adding support for based rollups, a crucial element of Ethereum’s roadmap.
 
 As a key component of Aligned’s vision, Aligned’s Interoperability Protocol will offer an intent-based bridge that will be integrated with our RaaS stack. It will leverage based sequencing and enable developers to create native trust-minimized solutions for users and financial institutions to efficiently move liquidity across chains.
 With each of these products, we are taking concrete steps toward fulfilling our mission of building a trustless and verifiable internet. By providing developers with the tools to create scalable, efficient, and secure applications, Aligned is tackling the fundamental challenges of trust that have long hindered the potential of blockchain and decentralized technologies.
-
-## Future additions
-
-- Propagation of the results to different L2s

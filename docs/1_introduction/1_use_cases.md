@@ -1,10 +1,50 @@
 # Use cases
 
-Aligned’s ZK verification layer for Ethereum makes proof verification affordable and scalable through our recursive [Proof Aggregation Service](../2_proof_aggregation_layer/architecture/1_overview.md). Use Aligned when you need to verify many proofs, expensive proofs, or proofs that aren’t economical in the EVM, and you still want results settled to Ethereum with Ethereum's own security.
+Teams use Aligned to launch remittances, neobanks, stablecoin payments and digital identity systems, and to run ZK-rollups that settle on Ethereum. Each use case below names the product it is built on.
 
-The ZK verification layer can be useful anytime ZK is used with Ethereum, but some clear use cases are described in this section.
+## Remittances
+
+Built on [Wallet-as-a-Service](https://docs.alignedlayer.com/wallet-as-a-service/introduction).
+
+Senders sign in with email or Google, approve with Face ID, a fingerprint or the screen lock, and send dollar stablecoins that settle on Ethereum. There is no seed phrase to write down and the network fee is covered.
+
+Every transfer needs two signatures, enforced on-chain: one from the user's passkey and one from Aligned. A stolen phone alone can't move funds, and Aligned alone can't either.
+
+See [Remittances](https://alignedlayer.com/use-cases/remittances) on alignedlayer.com.
+
+## Neobanks
+
+Built on [Wallet-as-a-Service](https://docs.alignedlayer.com/wallet-as-a-service/introduction).
+
+One SDK integration puts a non-custodial wallet behind the sign-up an app already has, so users never leave the app. With the mobile SDK, a team builds its own white-label wallet and controls the UI and the onboarding flow.
+
+Aligned is the second signer on every transaction, never a custodian.
+
+See [Neobanks](https://alignedlayer.com/use-cases/neobanks) on alignedlayer.com.
+
+## Stablecoin payments
+
+Built on [Wallet-as-a-Service](https://docs.alignedlayer.com/wallet-as-a-service/introduction).
+
+Customers hold and send dollar stablecoins from a wallet inside the app. Payments settle on Ethereum every day of the week, weekends and holidays included. The customer approves with a passkey and the network fee is covered.
+
+See [Stablecoin payments](https://alignedlayer.com/use-cases/stablecoin-payments) on alignedlayer.com.
+
+## Digital identity
+
+Built on [Wallet-as-a-Service](https://docs.alignedlayer.com/wallet-as-a-service/introduction) and [Rollup-as-a-Service](../3_raas/1_raas_platform.md).
+
+SovraWallet, built on Aligned's Wallet-as-a-Service, gives citizens a wallet behind a sign-in they already know. Keys stay on the device and there is no seed phrase to lose.
+
+With [Propia](https://blog.alignedlayer.com/propia-the-public-trust-layer-for-verifiable-credentials/), the open protocol built by Sovra, LambdaClass and Aligned, a verifier checks a credential against a public registry instead of calling the issuer. The registry holds no personal data.
+
+[Sovra](https://blog.alignedlayer.com/aligned-sovra-partner-to-power-digital-trust-in-latin-america/) serves 8M+ citizens across Argentina, Mexico and Colombia and runs its own chain, SovraChain, through Rollup-as-a-Service. ethrex L2 already supports the Proof Aggregation Service. Migrating SovraChain onto it is planned, with no estimated date.
+
+See [Digital identity](https://alignedlayer.com/use-cases/digital-identity) on alignedlayer.com.
 
 ## ZK-rollups and Ethereum scaling
+
+Built on the [Proof Aggregation Service](../2_proof_aggregation_layer/architecture/1_overview.md) and [Rollup-as-a-Service](../3_raas/1_raas_platform.md).
 
 Rollups produce ZK proofs of state transitions and need to verify (settle) those results on Ethereum. Verification can cost ZK-rollup operators millions per year, and infrequent verification to save on gas leads to longer exit windows and worse UX.
 
@@ -14,77 +54,12 @@ Rollups produce ZK proofs of state transitions and need to verify (settle) those
 - Keeps full L1 security and adds no cryptoeconomic trust assumptions: the aggregated proof is checked by an Ethereum smart contract like any other ZK proof.
 
 {% hint style="success" %}
-Our RaaS makes launching [based ZK-rollups](https://blog.alignedlayer.com/aligned-raas-based-rollups-to-build-the-future-of-ethereum/) (Ethrex stack) possible in one click and is integrated with our ZK verification layer to reduce costs.
+Our RaaS makes launching ZK-rollups (Ethrex stack) possible in one click and is integrated with our ZK verification layer to reduce costs. Aligned will support [based sequencing](https://blog.alignedlayer.com/aligned-raas-based-rollups-to-build-the-future-of-ethereum/), with transaction ordering governed by Ethereum L1; ethrex is building toward it.
 {% endhint %}
 
-## Fast, trust-minimized bridging & interoperability
+## How proof aggregation works
 
-Bridges and cross-chain systems verify source chain state/account proofs on the destination chain. We are also developing an intents and ZK-based fast interoperability protocol in-house to take full advantage of the ZK Verification Layer and to complement our RaaS platform.
-
-### **How Aligned helps:**
-
-- Makes verifying proofs economical at scale, so bridges can post consolidated checkpoints to L1 far more often than the raw gas cost would otherwise allow.
-
-{% hint style="success" %}
-The Mina ↔ Ethereum bridge uses Aligned to verify Mina’s Kimchi proofs on Ethereum ([blog post](https://blog.alignedlayer.com/mina-to-ethereum-bridge/)).
-{% endhint %}
-
-## zkTLS & web2-to-web3 data credentials
-
-Generate proofs about data fetched over TLS (bank account balances, KYC, social graphs) and use them onchain without revealing the raw data.
-
-### **How Aligned helps:**
-
-- Turns high-volume zkTLS attestations into a practical UX by amortizing verification cost across many attestations.
-- Keeps Ethereum as the root of trust, so a credential accepted onchain carries Ethereum's full security.
-
-## Verifiable AI (zkML / LLM inference proofs)
-
-To make AI verifiable, prove that model inference (or parts of a pipeline) ran correctly, or that an output meets policy constraints—then settle the result to Ethereum for auditability or onchain automation.
-
-### **How Aligned helps:**
-
-- zkVM proofs from systems like SP1 are supported today, so you can move from POCs to production-grade verification economics.
-- High-volume inference checks (micro-payments, agent marketplaces, model-usage attestations) become affordable once verification cost is shared across a batch, and compliance events settle with L1-final proofs.
-
-{% hint style="success" %}
-See our [blog post](https://blog.alignedlayer.com/the-era-of-ai-needs-ethereum-and-zk/) that expands on why we believe ZK and Ethereum will play a major role in the future of AI.
-{% endhint %}
-
-## Identity & verifiable credentials
-
-Issue/verify privacy-preserving credentials (DID/VC, age/eligibility proofs, reputation). Governments and enterprises can adopt ZK without forcing users to leak data.
-
-### **How Aligned helps:**
-
-- Makes credential verification cheap enough for mainstream UX while keeping Ethereum as the root of trust and avoiding the compromise of verifying proofs on a blockchain with lower security.
-- Already powering real identity stacks (e.g. [Sovra’s Digital Trust Stack](https://blog.alignedlayer.com/aligned-sovra-partner-to-power-digital-trust-in-latin-america/)).
-
-## ZK coprocessors & oracles
-
-Off-chain processes fetch data or perform heavy computations and return a ZK proof that onchain logic can trust. Allows offchain computation to be secured by onchain trust, giving smart contracts greater expressivity.
-
-### **How Aligned helps:**
-
-- Lets you run richer computations and affordably verify them onchain.
-- A natural way to add computational trust and reduce L1 gas bottlenecks for oracle-like systems, at the highest available security level.
-
-## Onchain gaming & interactive apps
-
-Games and interactive dapps that prove game validity, scores/results, or anti-cheat logic with ZK.
-
-### **How Aligned helps:**
-
-- Sharing verification cost across many proofs makes regular and frequent proving economical.
-- We’ve highlighted early builders in our [hackathon spotlights](https://blog.alignedlayer.com/tag/hackathons/).
-
-{% hint style="success" %}
-_**Coming soon:**_ Our **ZK Arcade** will let users verify proofs of game results using Aligned.
-{% endhint %}
-
-## How it works
-
-Developers submit their ZK proofs to the Proof Aggregation Service, where they are aggregated into a single recursive proof that is then verified on Ethereum. By aggregating many proofs into one, the cost of on-chain verification is amortized across the batch — you effectively pay a fraction of the full price, plus a small aggregation fee.
+Developers submit their ZK proofs to the Proof Aggregation Service, where they are aggregated into a single recursive proof that is then verified on Ethereum. By aggregating many proofs into one, the cost of on-chain verification is amortized across the batch, so you effectively pay a fraction of the full price, plus a small aggregation fee.
 
 Because the final proof is verified by an Ethereum smart contract, this carries the full cryptographic security of Ethereum. The tradeoff is latency: proofs are settled within the aggregation window, which defaults to 24 hours.
 
@@ -98,12 +73,4 @@ Aligned currently aggregates SP1 compressed proofs, with more zkVMs on the roadm
 
 - [All the proof aggregation solutions will use RISC-V zkVMs](https://blog.alignedlayer.com/all-the-proof-aggregation-solutions-will-use-risc-v-zkvms/)
 - [Aligned RaaS: Based ZK-rollups using Ethrex](https://blog.alignedlayer.com/why-is-aligned-using-ethrex-for-based-zk-rollups/)
-- [Mina ↔ Ethereum bridge](https://blog.alignedlayer.com/mina-to-ethereum-bridge/)
 - [Why based rollups?](https://blog.alignedlayer.com/aligned-raas-based-rollups-to-build-the-future-of-ethereum/)
-
-## Future additions
-
-- Use cases: Aligned RaaS
-- Use cases: Meta-proving services
-- Use cases: Aligned Wallets-as-a-Service
-- Use cases: Aligned Interoperability protocol
