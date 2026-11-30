@@ -95,6 +95,5 @@ Aligned currently aggregates SP1 compressed proofs, with more zkVMs on the roadm
 ## Future additions
 
 - Use cases: Aligned RaaS
-- Use cases: Meta-proving services
 - Use cases: Aligned Wallets-as-a-Service
 - Use cases: Aligned Interoperability protocol

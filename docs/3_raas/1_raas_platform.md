@@ -6,7 +6,7 @@
 
 Aligned's RaaS platform integrates RISC-V zkVMs, the new [Ethrex execution client](https://github.com/lambdaclass/ethrex), and our ZK Verification Layer to offer fast, reliable, and secure one-click ZK-rollup deployment, making it as simple as launching a Web2 service. Aligned will support based sequencing, with transaction ordering governed by Ethereum L1; ethrex is building toward it.
 
-Our RaaS platform will be integrated with our upcoming products to give developers all the tools they need to operate a complete ecosystem: wallet-as-a-service infrastructure for simplified onboarding, meta-proving services that give users access to provers provided by Aligned or other third-party centralized or decentralized proving services, and our interoperability protocol for efficient cross-chain liquidity access.
+Our RaaS platform will be integrated with our upcoming products to give developers all the tools they need to operate a complete ecosystem: wallet-as-a-service infrastructure for simplified onboarding and our interoperability protocol for efficient cross-chain liquidity access.
 
 ![Figure 1: Aligned Suite of Products](../images/aligned_suite_of_products.png)
 
@@ -21,7 +21,7 @@ Aligned chose Ethrex as the rollup stack for our RaaS platform due to its stable
 Ethrex operates in two modes:
 
 - Ethrex L1: a streamlined Ethereum execution client
-- Ethrex L2: a ZK-rollup client supporting multiple proving systems (SP1 and Trusted Execution Environments (TEEs) in production, with ZisK and OpenVM integrations underway)
+- Ethrex L2: a ZK-rollup client supporting multiple proving systems (SP1 and Trusted Execution Environments (TEEs) in production)
 
 Ethrex's design principles emphasize minimalism, clarity, and simplicity, resulting in a codebase that is both fast and resilient. This approach enables rapid iteration and the early adoption of next-generation features, which is crucial for staying ahead in the rapidly evolving blockchain landscape. Additionally, Ethrex's vertical integration and minimal dependencies ensure efficient operation and ease of maintenance, enabling low overhead and providing a robust foundation for our services.
 
