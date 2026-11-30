@@ -27,7 +27,7 @@ Aligned suite of products and services includes:
 
 ![Figure 1: Aligned Suite of Products](../images/aligned_suite_of_products.png)
 
-Read more: [The Aligned Roadmap](https://roadmap.alignedlayer.com) and [the Aligned Manifesto](https://blog.alignedlayer.com/aligned-manifesto/)
+Read more: [the Aligned roadmap](5_roadmap.md) and [the Aligned Manifesto](https://blog.alignedlayer.com/aligned-manifesto/)
 
 By vertically integrating our stack we can provide the best developer experience and highest performance at the lowest possible cost.
 
