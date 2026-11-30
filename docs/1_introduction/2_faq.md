@@ -26,6 +26,10 @@ The cost of verifying the aggregated proof on Ethereum is amortized across every
 
 Proofs are aggregated and settled to Ethereum within the aggregation window, which defaults to 24 hours. This is the tradeoff for getting Ethereum's full cryptographic security on a per-proof cost that would otherwise be impractical.
 
+### What is the status of the Proof Aggregation Service?
+
+The Proof Aggregation Service is live on mainnet alpha.
+
 ### Why is Aligned building its stack?
 
 Aligned is building its stack to provide the infrastructure for a trustless, verifiable internet. Its vertically integrated stack enables developers to create applications across industries like finance and AI, with one-click solutions for rollups, wallets, and several zero-knowledge (ZK) services. Innovations in proving virtual machines, like Risc0, Jolt, SP1, and Valida, allow users to generate proof of computation integrity using languages like Rust or C. However, Ethereum’s proof verification is costly and slow, limiting innovation. Aligned addresses this with its Proof Aggregation Service, reducing verification costs and increasing throughput. In addition, Aligned offers a Wallet-as-a-Service infrastructure for simplifying wallet generation, and a Rollup-as-a-Service (RaaS) platform for easy ZK-rollup deployment. Its Interoperability Protocol also supports trust-minimized cross-chain liquidity movement. Together, these innovations aim to build a scalable, secure, and trustless internet.
@@ -98,7 +102,3 @@ Verifiable computation allows developers to build applications that help Ethereu
 ### What are the use cases for Aligned's stack?
 
 We believe that there are many things that will be built using Aligned's stack that we have not even imagined yet. For some possible use cases please see [this page](1_use_cases.md).
-
-### What about TEEs?
-
-Aligned's stack will also verify remote attestations made by Trusted Execution Environments (TEEs). We believe TEEs provide an alternative to ZK in some applications where ZK is too computationally intensive or as an additional mechanism to provide integrity (_e.g._ in multiproofs).

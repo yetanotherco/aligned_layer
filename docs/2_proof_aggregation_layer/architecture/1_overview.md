@@ -1,5 +1,9 @@
 # Overview
 
+{% hint style="info" %}
+**Status:** live on mainnet alpha.
+{% endhint %}
+
 ## Aligned's Proof Aggregation Service in a nutshell
 
 Aligned's Proof Aggregation Service introduces a scalable solution: compressing multiple proofs into one using recursion, drastically reducing verification costs while maintaining Ethereum-level security. It is designed to give developers flexible, cost-efficient infrastructure for proving systems.
