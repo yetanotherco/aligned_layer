@@ -31,10 +31,10 @@ Read more: [The Aligned Roadmap](https://roadmap.alignedlayer.com) and [the Alig
 
 By vertically integrating our stack we can provide the best developer experience and highest performance at the lowest possible cost.
 
-- Fully open-source—no proprietary code or licenses
-- Simplicity and minimalism—easy to maintain
-- Modular and flexible—customizable to meet your business needs
-- Future-proofed—designed to support emerging technologies
+- Fully open-source: no proprietary code or licenses
+- Simplicity and minimalism: easy to maintain
+- Modular and flexible: customizable to meet your business needs
+- Future-proofed: designed to support emerging technologies
 
 Whether you’re a seasoned crypto builder or an enterprise launching your first blockchain project, Aligned gives you the tools to deploy powerful Ethereum-native infrastructure without compromising on security, performance, or flexibility.
 
