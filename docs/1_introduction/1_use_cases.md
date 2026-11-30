@@ -54,7 +54,7 @@ Rollups produce ZK proofs of state transitions and need to verify (settle) those
 - Keeps full L1 security and adds no cryptoeconomic trust assumptions: the aggregated proof is checked by an Ethereum smart contract like any other ZK proof.
 
 {% hint style="success" %}
-Our RaaS makes launching ZK-rollups (Ethrex stack) possible in one click and is integrated with our ZK verification layer to reduce costs. Aligned will support [based sequencing](https://blog.alignedlayer.com/aligned-raas-based-rollups-to-build-the-future-of-ethereum/), with transaction ordering governed by Ethereum L1; ethrex is building toward it.
+Our RaaS makes launching ZK-rollups (ethrex stack) possible in one click and is integrated with our Proof Aggregation Service to reduce costs. Aligned will support [based sequencing](https://blog.alignedlayer.com/aligned-raas-based-rollups-to-build-the-future-of-ethereum/), with transaction ordering governed by Ethereum L1; ethrex is building toward it.
 {% endhint %}
 
 ## How proof aggregation works
