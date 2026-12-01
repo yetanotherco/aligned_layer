@@ -2,7 +2,7 @@
 
 ## What is Aligned?
 
-Aligned is a vertically integrated stack for building applications on a verifiable internet. Whether it's financial infrastructure or AI systems, we provide the foundation for provable execution with one-click solutions for wallets, rollups, interoperability, and ZK services in a world where trust is no longer a given.
+Aligned is a vertically integrated stack for building applications on a verifiable internet. Whether it's financial infrastructure or AI systems, we provide the foundation for provable execution with one-click solutions for wallets, rollups, and ZK services in a world where trust is no longer a given.
 
 ## Mission
 
@@ -22,7 +22,7 @@ Aligned suite of products and services includes:
 
 - ZK Verification Layer (the Proof Aggregation Service)
 - Rollup-as-a-Service (RaaS) Platform
-- Interoperability Protocol
+- [Interoperability](../4_interoperability/1_interoperability.md) (under active development)
 - Wallet-as-a-Service
 
 ![Figure 1: Aligned Suite of Products](../images/aligned_suite_of_products.png)
@@ -74,5 +74,6 @@ Because the final proof is verified by an Ethereum smart contract, this achieves
 
 Aligned’s stack also provides a one-click solution for wallets and rollups. With Aligned’s Wallet-as-a-service infrastructure, developers can easily generate embedded wallets for users, supporting rollups and mobile integrations. It will leverage the latest account abstraction technology, offering seamless wallet services backed by our robust tech stack. And rollups Aligned's RaaS platform simplifies ZK-rollup deployment, allowing clients to launch L2 chains without needing deep blockchain expertise. It streamlines the process for developers and is also adding support for based rollups, a crucial element of Ethereum’s roadmap.
 
-As a key component of Aligned’s vision, Aligned’s Interoperability Protocol will offer an intent-based bridge that will be integrated with our RaaS stack. It will leverage based sequencing and enable developers to create native trust-minimized solutions for users and financial institutions to efficiently move liquidity across chains.
+[Interoperability](../4_interoperability/1_interoperability.md) is under active development.
+
 With each of these products, we are taking concrete steps toward fulfilling our mission of building a trustless and verifiable internet. By providing developers with the tools to create scalable, efficient, and secure applications, Aligned is tackling the fundamental challenges of trust that have long hindered the potential of blockchain and decentralized technologies.

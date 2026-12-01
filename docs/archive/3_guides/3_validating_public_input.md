@@ -2,7 +2,7 @@
 
 > **Deprecated.** This page documents the Aligned Verification Layer, which is no
 > longer active. It is kept for historical reference only. Aligned's active
-> product is the [Proof Aggregation Service](../../2_proof_aggregation_layer/architecture/1_overview.md).
+> product is the [Proof Aggregation Service](../../2_proof_aggregation_layer/architecture/README.md).
 
 In some applications, it is crucial to ensure that a third party has performed a computation correctly and to make use of the result of that computation. To achieve this, the third party must interact with Aligned, using the Aligned SDK, to obtain the `AlignedVerificationData`, a receipt indicating that the proof of the computation was verified correctly. The application should then receive both the `AlignedVerificationData` and the result of the computation. After confirming that the proof was verified by Aligned, it must check that the posted result matches the one committed in the `AlignedVerificationData`.
 

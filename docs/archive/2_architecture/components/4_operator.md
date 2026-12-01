@@ -2,7 +2,7 @@
 
 > **Deprecated.** This page documents the Aligned Verification Layer, which is no
 > longer active. It is kept for historical reference only. Aligned's active
-> product is the [Proof Aggregation Service](../../../2_proof_aggregation_layer/architecture/1_overview.md).
+> product is the [Proof Aggregation Service](../../../2_proof_aggregation_layer/architecture/README.md).
 
 The Operators verify the ZK Proofs and are the Eigenlayer restakers. They also insert financial security into the system, and leverage Ethereum's security for any AVS they take part in (e.g. Aligned).
 

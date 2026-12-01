@@ -6,7 +6,7 @@
 > be used for new integrations.
 
 Aligned's active ZK verification product is the
-[Proof Aggregation Service](../2_proof_aggregation_layer/architecture/1_overview.md). To submit
+[Proof Aggregation Service](../2_proof_aggregation_layer/architecture/README.md). To submit
 proofs, see the [Proof Aggregation Service guide](../2_proof_aggregation_layer/guides/5_integration_example.md),
 the [Aggregation Mode CLI](../2_proof_aggregation_layer/guides/3_cli.md) and the
 [Aggregation Mode SDK](../2_proof_aggregation_layer/guides/4_sdk.md).

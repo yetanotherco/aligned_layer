@@ -3,7 +3,7 @@
 > **Deprecated.** The Aligned Verification Layer is no longer active and is not
 > accepting new operators. This guide is kept for historical reference only.
 > Aligned's active product is the
-> [Proof Aggregation Service](../../2_proof_aggregation_layer/architecture/1_overview.md).
+> [Proof Aggregation Service](../../2_proof_aggregation_layer/architecture/README.md).
 
 The EigenLayer Operator installation guide is available [here](https://docs.eigencloud.xyz/products/eigenlayer/operators/howto/operator-installation).
 

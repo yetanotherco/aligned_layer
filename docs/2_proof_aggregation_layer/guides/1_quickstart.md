@@ -69,7 +69,7 @@ INFO Proof submitted successfully. Task ID: 3f9a1c4e-...
 
 ### 5. Wait for aggregation
 
-Your proof is batched with others and aggregated into a single recursive proof, which is then verified on Ethereum. This happens within the aggregation window — **24 hours by default** — so this step is not instant.
+Your proof is batched with others and aggregated into a single recursive proof, which is then verified on Ethereum. This happens within the aggregation window (**24 hours by default**), so this step is not instant.
 
 You can follow aggregated proofs as they land in the [Hoodi explorer](https://hoodi.explorer.alignedlayer.com).
 
@@ -93,7 +93,7 @@ If your proof is not found, pass an earlier `--from-block` to search further bac
 
 ## Next steps
 
-- [Generating proofs for Aligned](2_generating_proofs.md) — produce these files from your own SP1 program
-- [Integration example](5_integration_example.md) — a toy L2 built on the Proof Aggregation Layer
+- [Generating proofs for Aligned](2_generating_proofs.md): produce these files from your own SP1 program
+- [Integration example](5_integration_example.md): a toy L2 built on the Proof Aggregation Layer
 - [Aggregation Mode CLI](3_cli.md) and [SDK](4_sdk.md) references
-- [Architecture overview](../architecture/1_overview.md) — how aggregation works under the hood
+- [Architecture](../architecture/README.md): how aggregation works under the hood

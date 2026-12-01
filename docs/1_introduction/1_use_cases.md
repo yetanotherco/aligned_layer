@@ -1,6 +1,6 @@
 # Use cases
 
-Teams use Aligned to launch remittances, neobanks, stablecoin payments and digital identity systems, and to run ZK-rollups that settle on Ethereum. Each use case below names the product it is built on.
+Teams use Aligned to launch remittances, neobanks, stablecoin payments and digital identity systems, and to run their own chains and ZK-rollups that settle on Ethereum. Each use case below names the product it is built on.
 
 ## Remittances
 
@@ -38,13 +38,31 @@ SovraWallet, built on Aligned's Wallet-as-a-Service, gives citizens a wallet beh
 
 With [Propia](https://blog.alignedlayer.com/propia-the-public-trust-layer-for-verifiable-credentials/), the open protocol built by Sovra, LambdaClass and Aligned, a verifier checks a credential against a public registry instead of calling the issuer. The registry holds no personal data.
 
-[Sovra](https://blog.alignedlayer.com/aligned-sovra-partner-to-power-digital-trust-in-latin-america/) serves 8M+ citizens across Argentina, Mexico and Colombia and runs its own chain, SovraChain, through Rollup-as-a-Service. ethrex L2 already supports the Proof Aggregation Service. Migrating SovraChain onto it is planned, with no estimated date.
+[Sovra](https://blog.alignedlayer.com/aligned-sovra-partner-to-power-digital-trust-in-latin-america/) serves 8M+ citizens across Argentina, Mexico and Colombia and runs its own chain, SovraChain, through Rollup-as-a-Service. See [Custom chains](#custom-chains) below.
 
 See [Digital identity](https://alignedlayer.com/use-cases/digital-identity) on alignedlayer.com.
 
+## Custom chains
+
+Built on [Rollup-as-a-Service](../3_raas/1_raas_platform.md).
+
+A team that needs its own rules, its own throughput or its own registry can run a dedicated chain that Ethereum settles. The chain is built with ethrex, and Aligned deploys and operates it through Rollup-as-a-Service.
+
+Transactions run in batches. Every batch is proven, and Ethereum verifies the proof before it accepts the new state. Settlement belongs to no single party, Aligned included: anyone can check the finalized state with their own node.
+
+### SovraChain
+
+SovraChain is [Sovra](https://sovra.io/)'s chain for digital identity. Sovra was the first major client to start building with Rollup-as-a-Service.
+
+An identity registry on a shared database depends on one operator for its availability, the order of its updates and its history. On SovraChain, registry updates (new issuers, key changes, revocations) run in batches that Ethereum verifies with a short proof, which keeps population-scale updates affordable. No issuer, government or infrastructure provider controls settlement.
+
+ethrex L2 already supports the Proof Aggregation Service. Migrating SovraChain onto it, so many proofs share one verification on Ethereum, is planned, with no estimated date.
+
+See [SovraChain](https://alignedlayer.com/partners/sovra) on alignedlayer.com.
+
 ## ZK-rollups and Ethereum scaling
 
-Built on the [Proof Aggregation Service](../2_proof_aggregation_layer/architecture/1_overview.md) and [Rollup-as-a-Service](../3_raas/1_raas_platform.md).
+Built on the [Proof Aggregation Service](../2_proof_aggregation_layer/architecture/README.md) and [Rollup-as-a-Service](../3_raas/1_raas_platform.md).
 
 Rollups produce ZK proofs of state transitions and need to verify (settle) those results on Ethereum. Verification can cost ZK-rollup operators millions per year, and infrequent verification to save on gas leads to longer exit windows and worse UX.
 
@@ -63,7 +81,7 @@ Developers submit their ZK proofs to the Proof Aggregation Service, where they a
 
 Because the final proof is verified by an Ethereum smart contract, this carries the full cryptographic security of Ethereum. The tradeoff is latency: proofs are settled within the aggregation window, which defaults to 24 hours.
 
-See the [architecture overview](../2_proof_aggregation_layer/architecture/1_overview.md) and the [deep dive](../2_proof_aggregation_layer/architecture/2_deep_dive.md) for the details.
+See the [architecture page](../2_proof_aggregation_layer/architecture/README.md) and the [deep dive](../2_proof_aggregation_layer/architecture/2_deep_dive.md) for the details.
 
 ## Supported proof systems
 

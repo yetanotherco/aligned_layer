@@ -1,4 +1,4 @@
-# Overview
+# Architecture
 
 {% hint style="info" %}
 **Status:** live on mainnet alpha.
