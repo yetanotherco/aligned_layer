@@ -18,12 +18,12 @@ Aligned's RaaS platform will offer significant benefits, starting with substanti
 
 Aligned chose ethrex as the rollup stack for our RaaS platform due to its stable, minimalist, and modular design. This aligns with our commitment to reliability and performance, and ensures that we can continue to offer our users the best technology to access Ethereum.
 
-Ethrex operates in two modes:
+ethrex operates in two modes:
 
-- Ethrex L1: a streamlined Ethereum execution client
-- Ethrex L2: a ZK-rollup client supporting multiple proving systems (SP1 and Trusted Execution Environments (TEEs) in production)
+- ethrex L1: a streamlined Ethereum execution client
+- ethrex L2: a ZK-rollup client supporting multiple proving systems (SP1 and Trusted Execution Environments (TEEs) in production)
 
-Ethrex's design principles emphasize minimalism, clarity, and simplicity, resulting in a codebase that is both fast and resilient. This approach enables rapid iteration and the early adoption of next-generation features, which is crucial for staying ahead in the rapidly evolving blockchain landscape. Additionally, ethrex's vertical integration and minimal dependencies ensure efficient operation and ease of maintenance, enabling low overhead and providing a robust foundation for our services.
+ethrex's design principles emphasize minimalism, clarity, and simplicity, resulting in a codebase that is both fast and resilient. This approach enables rapid iteration and the early adoption of next-generation features, which is crucial for staying ahead in the rapidly evolving blockchain landscape. Additionally, ethrex's vertical integration and minimal dependencies ensure efficient operation and ease of maintenance, enabling low overhead and providing a robust foundation for our services.
 
 By leveraging ethrex, Aligned can offer a streamlined, high-performance RaaS platform that simplifies the deployment of Layer 2 chains, empowering developers to build scalable applications with greater efficiency and control.
 
