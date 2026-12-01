@@ -2,25 +2,19 @@
 
 This page lists every Aligned product, its current status and what comes next. It is updated when a status changes.
 
-Last updated: November 30, 2026.
+Last updated: December 1, 2026.
 
-| Product | Status | 
-| --- | --- | 
-| [Proof Aggregation Service](../2_proof_aggregation_layer/architecture/README.md) | Live on mainnet alpha | 
-| [Rollup-as-a-Service](../3_raas/1_raas_platform.md) | In production with selected partners | 
-| [Wallet-as-a-Service](https://docs.alignedlayer.com/wallet-as-a-service/introduction) | In production with selected partners | 
-| [Interoperability](../4_interoperability/1_interoperability.md) | In active development | 
-| Lambda VM | Under active development, not yet meant for production use | 
+![The Aligned roadmap: the status of every product](../images/aligned_roadmap.png)
 
 ## Proof Aggregation Service
 
-**Status:** live on mainnet alpha.
+**Status:** live on mainnet alpha. See the [Architecture page](../2_proof_aggregation_layer/architecture/README.md).
 
 The service aggregates SP1 compressed proofs today. More proving systems are on the roadmap: see [Supported Verifiers](../2_proof_aggregation_layer/architecture/4_supported_verifiers.md).
 
 ## Rollup-as-a-Service
 
-**Status:** in production with selected partners. Partner L2s are live on Ethereum mainnet.
+**Status:** in production with selected partners. Partner L2s are live on Ethereum mainnet. See the [RaaS Platform page](../3_raas/1_raas_platform.md).
 
 - Aligned will support based sequencing, with transaction ordering governed by Ethereum L1. ethrex is building toward it.
 - ethrex L2 already supports the Proof Aggregation Service. Migrating Sovra's SovraChain onto it is planned, with no estimated date.
@@ -33,7 +27,7 @@ The platform is not generally available and its interfaces are still changing. T
 
 ## Interoperability
 
-**Status:** in active development.
+**Status:** under active development. See the [Interoperability page](../4_interoperability/1_interoperability.md).
 
 - Chains launched with Aligned will share one native bridge, the ethrex Shared Bridge. Transfers between those chains will settle through Ethereum L1.
 - An intent-based design for connecting to chains outside Aligned is in research.
