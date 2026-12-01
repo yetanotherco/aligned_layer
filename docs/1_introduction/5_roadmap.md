@@ -11,6 +11,7 @@ Last updated: November 30, 2026.
 | [Wallet-as-a-Service](https://docs.alignedlayer.com/wallet-as-a-service/introduction) | In production with selected partners | 
 | Interoperability | In active development | 
 | Lambda VM | Under active development, not yet meant for production use | 
+
 ## Proof Aggregation Service
 
 **Status:** live on mainnet alpha.
