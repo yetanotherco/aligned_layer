@@ -4,7 +4,7 @@
 **Status:** in production with selected partners. Partner L2s are live on Ethereum mainnet.
 {% endhint %}
 
-Aligned's RaaS platform integrates RISC-V zkVMs, the new [Ethrex execution client](https://github.com/lambdaclass/ethrex), and our ZK Verification Layer to offer fast, reliable, and secure one-click ZK-rollup deployment, making it as simple as launching a Web2 service. Aligned will support based sequencing, with transaction ordering governed by Ethereum L1; ethrex is building toward it.
+Aligned's RaaS platform integrates RISC-V zkVMs, the [ethrex execution client](https://github.com/lambdaclass/ethrex), and our Proof Aggregation Service to offer fast, reliable, and secure one-click ZK-rollup deployment, making it as simple as launching a Web2 service. Aligned will support based sequencing, with transaction ordering governed by Ethereum L1; ethrex is building toward it.
 
 Our RaaS platform will be integrated with our upcoming products to give developers all the tools they need to operate a complete ecosystem: wallet-as-a-service infrastructure for simplified onboarding and our interoperability protocol for efficient cross-chain liquidity access.
 
@@ -14,20 +14,24 @@ Our RaaS platform will be integrated with our upcoming products to give develope
 
 Aligned's RaaS platform will offer significant benefits, starting with substantial time and cost savings, enabling teams to deploy rollups faster and more affordably. This accessibility unlocks new use cases that would otherwise be economically unfeasible. A key advantage is customizability and modularity. Our platform will enable easy mixing and matching of different rollup components, helping build the ideal solution for specific needs. From initial deployment to long-term maintenance, we handle upgrades, performance optimization, and assist you in integrating new capabilities as they emerge.
 
-## Why is Aligned using Ethrex for ZK-rollups?
+## Why is Aligned using ethrex for ZK-rollups?
 
-Aligned chose Ethrex as the rollup stack for our RaaS platform due to its stable, minimalist, and modular design. This aligns with our commitment to reliability and performance, and ensures that we can continue to offer our users the best technology to access Ethereum.
+Aligned chose ethrex as the rollup stack for our RaaS platform due to its stable, minimalist, and modular design. This aligns with our commitment to reliability and performance, and ensures that we can continue to offer our users the best technology to access Ethereum.
 
-Ethrex operates in two modes:
+ethrex operates in two modes:
 
-- Ethrex L1: a streamlined Ethereum execution client
-- Ethrex L2: a ZK-rollup client supporting multiple proving systems (SP1 and Trusted Execution Environments (TEEs) in production)
+- ethrex L1: a streamlined Ethereum execution client
+- ethrex L2: a ZK-rollup client supporting multiple proving systems (SP1 and Trusted Execution Environments (TEEs) in production)
 
-Ethrex's design principles emphasize minimalism, clarity, and simplicity, resulting in a codebase that is both fast and resilient. This approach enables rapid iteration and the early adoption of next-generation features, which is crucial for staying ahead in the rapidly evolving blockchain landscape. Additionally, Ethrex's vertical integration and minimal dependencies ensure efficient operation and ease of maintenance, enabling low overhead and providing a robust foundation for our services.
+ethrex's design principles emphasize minimalism, clarity, and simplicity, resulting in a codebase that is both fast and resilient. This approach enables rapid iteration and the early adoption of next-generation features, which is crucial for staying ahead in the rapidly evolving blockchain landscape. Additionally, ethrex's vertical integration and minimal dependencies ensure efficient operation and ease of maintenance, enabling low overhead and providing a robust foundation for our services.
 
-By leveraging Ethrex, Aligned can offer a streamlined, high-performance RaaS platform that simplifies the deployment of Layer 2 chains, empowering developers to build scalable applications with greater efficiency and control.
+By leveraging ethrex, Aligned can offer a streamlined, high-performance RaaS platform that simplifies the deployment of Layer 2 chains, empowering developers to build scalable applications with greater efficiency and control.
 
 ## What are Based rollups?
+
+{% hint style="info" %}
+Based sequencing is planned. This section and the next describe the target design, not what Aligned's RaaS platform runs today.
+{% endhint %}
 
 Based rollups are rollups that use Ethereum L1 proposers and builders for sequencing (ordering its transactions and forming blocks), as opposed to a separate (typically centralized) sequencer. 
 
