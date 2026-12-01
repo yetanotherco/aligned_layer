@@ -7,6 +7,7 @@
 * [FAQ](1_introduction/2_faq.md)
 * [Why ZK and Aligned?](1_introduction/3_why_zk.md)
 * [Security and audits](1_introduction/4_audits.md)
+* [Roadmap](1_introduction/5_roadmap.md)
 * [Website](https://alignedlayer.com)
 
 ## Proof Aggregation Layer
