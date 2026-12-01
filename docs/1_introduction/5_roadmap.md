@@ -4,19 +4,18 @@ This page lists every Aligned product, its current status and what comes next. I
 
 Last updated: November 30, 2026.
 
-| Product | Status | What comes next |
-| --- | --- | --- |
-| [Proof Aggregation Service](../2_proof_aggregation_layer/architecture/1_overview.md) | Live on mainnet alpha | More proof systems |
-| [Rollup-as-a-Service](../3_raas/1_raas_platform.md) | In production with selected partners | Based sequencing; SovraChain on the Proof Aggregation Service |
-| [Wallet-as-a-Service](https://docs.alignedlayer.com/wallet-as-a-service/introduction) | In production with selected partners | General availability |
-| Interoperability | In active development | Shared bridge between chains launched with Aligned |
-| Lambda VM | Under active development, not yet meant for production use | Proving chains launched with Rollup-as-a-Service |
-
+| Product | Status | 
+| --- | --- | 
+| [Proof Aggregation Service](../2_proof_aggregation_layer/architecture/1_overview.md) | Live on mainnet alpha | 
+| [Rollup-as-a-Service](../3_raas/1_raas_platform.md) | In production with selected partners | 
+| [Wallet-as-a-Service](https://docs.alignedlayer.com/wallet-as-a-service/introduction) | In production with selected partners | 
+| Interoperability | In active development | 
+| Lambda VM | Under active development, not yet meant for production use | 
 ## Proof Aggregation Service
 
 **Status:** live on mainnet alpha.
 
-The service aggregates SP1 compressed proofs today. More proof systems are on the roadmap: see [Supported Verifiers](../2_proof_aggregation_layer/architecture/4_supported_verifiers.md).
+The service aggregates SP1 compressed proofs today. More proving systems are on the roadmap: see [Supported Verifiers](../2_proof_aggregation_layer/architecture/4_supported_verifiers.md).
 
 ## Rollup-as-a-Service
 
