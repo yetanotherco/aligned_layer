@@ -2,7 +2,7 @@
 
 > **Deprecated.** This page documents the Aligned Verification Layer, which is no
 > longer active. It is kept for historical reference only. Aligned's active
-> product is the [Proof Aggregation Service](../../2_proof_aggregation_layer/architecture/1_overview.md).
+> product is the [Proof Aggregation Service](../../2_proof_aggregation_layer/architecture/README.md).
 
 Aligned's infrastructure contains a key element, the [Batcher](../2_architecture/components/1_batcher.md),
 which bundles many proofs together to reduce the cost of both submission and verification for each proof.

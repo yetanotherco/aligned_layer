@@ -2,7 +2,7 @@
 
 > **Deprecated.** This page documents the Aligned Verification Layer, which is no
 > longer active. It is kept for historical reference only. Aligned's active
-> product is the [Proof Aggregation Service](../../2_proof_aggregation_layer/architecture/1_overview.md).
+> product is the [Proof Aggregation Service](../../2_proof_aggregation_layer/architecture/README.md).
 
 The Aligned SDK aims to help developers interact with Aligned in a simple way.
 Using the Aligned SDK, you can do things like submitting and verifying proofs through the Aligned Batcher, as well as checking the inclusion of the verified proofs on-chain.

@@ -3,7 +3,7 @@
 > **Deprecated.** The Aligned Verification Layer is no longer active and is not
 > accepting new operators. This guide is kept for historical reference only.
 > Aligned's active product is the
-> [Proof Aggregation Service](../../2_proof_aggregation_layer/architecture/1_overview.md).
+> [Proof Aggregation Service](../../2_proof_aggregation_layer/architecture/README.md).
 
 ### How to resolve the error "Error in new task subscription"
 
