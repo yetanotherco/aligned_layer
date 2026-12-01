@@ -6,10 +6,10 @@ Last updated: November 30, 2026.
 
 | Product | Status | 
 | --- | --- | 
-| [Proof Aggregation Service](../2_proof_aggregation_layer/architecture/1_overview.md) | Live on mainnet alpha | 
+| [Proof Aggregation Service](../2_proof_aggregation_layer/architecture/README.md) | Live on mainnet alpha | 
 | [Rollup-as-a-Service](../3_raas/1_raas_platform.md) | In production with selected partners | 
 | [Wallet-as-a-Service](https://docs.alignedlayer.com/wallet-as-a-service/introduction) | In production with selected partners | 
-| Interoperability | In active development | 
+| [Interoperability](../4_interoperability/1_interoperability.md) | In active development | 
 | Lambda VM | Under active development, not yet meant for production use | 
 
 ## Proof Aggregation Service

@@ -6,7 +6,7 @@
 
 Aligned's RaaS platform integrates RISC-V zkVMs, the [ethrex execution client](https://github.com/lambdaclass/ethrex), and our Proof Aggregation Service to offer fast, reliable, and secure one-click ZK-rollup deployment, making it as simple as launching a Web2 service. Aligned will support based sequencing, with transaction ordering governed by Ethereum L1; ethrex is building toward it.
 
-Our RaaS platform will be integrated with our upcoming products to give developers all the tools they need to operate a complete ecosystem: wallet-as-a-service infrastructure for simplified onboarding and our interoperability protocol for efficient cross-chain liquidity access.
+Our RaaS platform will be integrated with our upcoming products to give developers all the tools they need to operate a complete ecosystem: wallet-as-a-service infrastructure for simplified onboarding and [Interoperability](../4_interoperability/1_interoperability.md), which is under active development.
 
 ![Figure 1: Aligned Suite of Products](../images/aligned_suite_of_products.png)
 

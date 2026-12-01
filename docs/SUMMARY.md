@@ -8,12 +8,12 @@
 * [Why ZK and Aligned?](1_introduction/3_why_zk.md)
 * [Security and audits](1_introduction/4_audits.md)
 * [Roadmap](1_introduction/5_roadmap.md)
+* [Contact](1_introduction/6_contact.md)
 * [Website](https://alignedlayer.com)
 
 ## Proof Aggregation Layer
 
-* Architecture
-    * [Overview](2_proof_aggregation_layer/architecture/1_overview.md)
+* [Architecture](2_proof_aggregation_layer/architecture/README.md)
     * [Deep Dive](2_proof_aggregation_layer/architecture/2_deep_dive.md)
     * [Explorer](2_proof_aggregation_layer/architecture/3_explorer.md)
     * [Supported Verifiers](2_proof_aggregation_layer/architecture/4_supported_verifiers.md)
@@ -34,3 +34,7 @@
 ## Rollup as a Service
 
 * [RaaS Platform](3_raas/1_raas_platform.md)
+
+## Interoperability
+
+* [Interoperability](4_interoperability/1_interoperability.md)
